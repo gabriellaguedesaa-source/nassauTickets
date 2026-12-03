@@ -194,6 +194,7 @@ O fluxo de trabalho prevê a validação das alterações em desenvolvimento ant
 |---|---|---|
 | Gabriella Guedes | 01847354 | Scrum Master |
 | Helena Nunes | 01792836 | Testadora |
+| Willams Eduardo | 01814383 | Documentador |
 
 ---
 
